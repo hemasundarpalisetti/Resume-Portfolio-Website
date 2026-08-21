@@ -28,6 +28,7 @@ header{
   background:#111827;
   padding:15px 10%;
   z-index:1000;
+  gap:30px;
 }
 
 nav{
@@ -131,8 +132,8 @@ nav{
 }
 
 .hero-image img{
-  width:300px;
-  border-radius:50%;
+  width:350px;
+  border-radius:100%;
   border:5px solid #38bdf8;
 }
 
@@ -150,10 +151,11 @@ nav{
 }
 
 .about-text{
+  font-size: 25px;
   text-align:center;
-  max-width:700px;
+  max-width:500px;
   margin:auto;
-  line-height:1.8;
+  line-height:2;
 }
 
 /* Skills */
@@ -161,7 +163,7 @@ nav{
 .skills-container{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
-  gap:20px;
+  gap:100px;
 }
 
 .skill-card{
@@ -179,7 +181,7 @@ nav{
 .skill-card i{
   font-size:40px;
   margin-bottom:15px;
-  color:#38bdf8;
+  color:#2d7594;
 }
 
 /* Projects */
@@ -214,8 +216,10 @@ nav{
 /* Contact */
 
 .contact-container{
+   display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
   text-align:center;
-  line-height:2;
 }
 
 /* Footer */

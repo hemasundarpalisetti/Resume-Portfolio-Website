@@ -7,7 +7,9 @@ const typing = document.getElementById("typing");
 const words = [
   "Web Developer",
   "AI/ML Learner",
-  "Engineering Student"
+  "Engineering Student",
+  "2nd year at SRI SIVANI COLLEGE OF ENGINEERING",
+  "branch AI&ML",
 ];
 
 let wordIndex = 0;
@@ -21,7 +23,7 @@ function typeEffect(){
 
     charIndex++;
 
-    setTimeout(typeEffect,100);
+    setTimeout(typeEffect,150);
 
   }else{
 
@@ -38,7 +40,7 @@ function eraseEffect(){
 
     charIndex--;
 
-    setTimeout(eraseEffect,50);
+    setTimeout(eraseEffect,100);
 
   }else{
 

@@ -1,177 +1,342 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Hema Sundar - Engineering Student, Web Developer, and AI/ML Enthusiast." />
+  <title>Hema Sundar | Portfolio</title>
 
-  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- Font Awesome -->
-  <link rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Navbar -->
   <header>
-    <nav>
-      <h2 class="logo">Portfolio</h2>
+    <nav class="nav-container">
+      <a href="#home" class="logo">
+        Hema<span class="logo-accent">Sundar</span>
+      </a>
 
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <div class="nav-actions">
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home" class="nav-item active">Home</a></li>
+          <li><a href="#about" class="nav-item">About</a></li>
+          <li><a href="#skills" class="nav-item">Skills</a></li>
+          <li><a href="#projects" class="nav-item">Projects</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
 
-      <button id="theme-btn">
-        <i class="fa-solid fa-moon"></i>
-      </button>
+        <div class="nav-btns">
+          <button id="theme-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <button id="menu-btn" class="menu-toggle" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
     </nav>
   </header>
 
   <!-- Hero Section -->
-  <section class="hero"  id="home">
-    <div class="hero-text">
-      <h1>Hi, I'm <span>Hema Sundar</span></h1>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="badge">
+          <span class="badge-dot"></span> Welcome to my portfolio
+        </div>
+        <h1>Hi, I'm <span class="gradient-text">Hema Sundar</span></h1>
+        <h2 class="typing-container">I am a <span id="typing"></span><span class="cursor">&nbsp;</span></h2>
 
-      <h2 id="typing"></h2>
+        <p class="hero-description">
+          Second-year Engineering student at <strong>Sri Sivani College of Engineering</strong> specializing in
+          <strong>AI & ML</strong>. Passionate about building responsive web applications, modern interfaces, and
+          exploring artificial intelligence.
+        </p>
 
-      <p>
-        Engineering student passionate about Web Development and AI/ML.
-      </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
 
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">View Projects</a>
-        <a href="#contact" class="btn-outline">Contact Me</a>
+      <div class="hero-image-wrapper">
+        <div class="image-glow"></div>
+        <div class="image-border">
+          <img src="WhatsApp Image 2026-08-21 at 7.51.43 PM.jpeg" alt="Hema Sundar Profile Photo" class="profile-img">
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="hero-image">
-      <img src="WhatsApp Image 2026-08-21 at 7.51.43 PM.jpeg" alt="profile">
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <p class="section-tag">GET TO KNOW ME</p>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <h3>Education</h3>
+        <p>B.Tech 2nd Year in <strong>Artificial Intelligence & Machine Learning (AI & ML)</strong> at Sri Sivani
+          College of Engineering.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">
+          <i class="fa-solid fa-laptop-code"></i>
+        </div>
+        <h3>Web Development</h3>
+        <p>Crafting responsive, user-friendly, and interactive web experiences using modern HTML, CSS, JavaScript, and
+          frameworks.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <h3>AI & Problem Solving</h3>
+        <p>Exploring machine learning models, core programming languages like Python, Java, and C, and building smart
+          software solutions.</p>
+      </div>
     </div>
   </section>
 
-  <!-- About -->
-  <section class="section" id="about">
-    <h2 class="section-title">About Me</h2>
-
-    <p class="about-text">
-      I am a second-year engineering student interested in
-      web development, AI, and modern technologies.
-      I enjoy building responsive websites and learning new tools.
-    </p>
-  </section>
-
-  <!-- Skills -->
+  <!-- Skills Section -->
   <section class="section" id="skills">
-    <h2 class="section-title">Skills</h2>
+    <div class="section-header">
+      <p class="section-tag">MY TECH STACK</p>
+      <h2 class="section-title">Technical Skills</h2>
+    </div>
 
     <div class="skills-container">
-
       <div class="skill-card">
-        <i class="fa-brands fa-html5"></i>
-        <h3>C language</h3>
-      </div>
-      <div class="skill-card">
-        <i class="fa-brands fa-html5"></i>
-        <h3>PYTHON</h3>
-      </div>
-      <div class="skill-card">
-        <i class="fa-brands fa-html5"></i>
-        <h3>JAVA</h3>
-      </div>
-      <div class="skill-card">
-        <i class="fa-brands fa-html5"></i>
-        <h3>HTML</h3>
+        <div class="skill-icon-wrap icon-c">
+          <i class="fa-solid fa-code"></i>
+        </div>
+        <h3>C Language</h3>
+        <span class="skill-badge">Core Logic</span>
       </div>
 
       <div class="skill-card">
-        <i class="fa-brands fa-css3-alt"></i>
-        <h3>CSS</h3>
+        <div class="skill-icon-wrap icon-python">
+          <i class="fa-brands fa-python"></i>
+        </div>
+        <h3>Python</h3>
+        <span class="skill-badge">AI / ML</span>
       </div>
 
       <div class="skill-card">
-        <i class="fa-brands fa-js"></i>
+        <div class="skill-icon-wrap icon-java">
+          <i class="fa-brands fa-java"></i>
+        </div>
+        <h3>Java</h3>
+        <span class="skill-badge">OOP</span>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap icon-html">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <h3>HTML5</h3>
+        <span class="skill-badge">Structure</span>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap icon-css">
+          <i class="fa-brands fa-css3-alt"></i>
+        </div>
+        <h3>CSS3</h3>
+        <span class="skill-badge">Styling</span>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon-wrap icon-js">
+          <i class="fa-brands fa-js"></i>
+        </div>
         <h3>JavaScript</h3>
+        <span class="skill-badge">Interactivity</span>
       </div>
 
       <div class="skill-card">
-        <i class="fa-brands fa-github"></i>
+        <div class="skill-icon-wrap icon-github">
+          <i class="fa-brands fa-github"></i>
+        </div>
         <h3>GitHub</h3>
+        <span class="skill-badge">Version Control</span>
       </div>
-
     </div>
   </section>
 
-  <!-- Projects -->
+  <!-- Projects Section -->
   <section class="section" id="projects">
-    <h2 class="section-title">Projects</h2>
+    <div class="section-header">
+      <p class="section-tag">FEATURED CREATIONS</p>
+      <h2 class="section-title">Projects</h2>
+    </div>
 
     <div class="projects-container">
-
       <div class="project-card">
+        <div class="project-card-header">
+          <div class="project-icon">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+          <span class="project-tag">Web App</span>
+        </div>
         <h3>Calculator App</h3>
-
-        <p>
-          Responsive calculator using HTML, CSS, and JavaScript.
-        </p>
-
-        <a href="https://hemasundarpalisetti.github.io/calculator-web-app/" class="btn-small">Live Demo</a>
+        <p>A sleek, responsive calculator built with HTML, CSS, and modern JavaScript featuring mathematical operations
+          and smooth keyboard/click support.</p>
+        <div class="project-tech">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://hemasundarpalisetti.github.io/calculator-web-app/" target="_blank" rel="noopener noreferrer"
+            class="btn-project">
+            <span>Live Demo</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
       </div>
 
       <div class="project-card">
-        <h3>Portfolio Website</h3>
-
-        <p>
-          Personal responsive portfolio website with dark mode.
-        </p>
-
-        <a href="#" class="btn-small">Live Demo</a>
+        <div class="project-card-header">
+          <div class="project-icon">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <span class="project-tag">Portfolio</span>
+        </div>
+        <h3>Personal Portfolio</h3>
+        <p>Personal responsive portfolio website built with modern CSS, responsive grid layouts, dynamic typewriter
+          animation, and dark/light themes.</p>
+        <div class="project-tech">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="#home" class="btn-project">
+            <span>Current View</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
       </div>
+
       <div class="project-card">
-        <h3>god vinayaka web</h3>
-
-        <p>
-          devotional web made using lovable.
-
-        </p>
-
-        <a href="https://vinayaka-divine-canvas.lovable.app" class="btn-small">Live Demo</a>
+        <div class="project-card-header">
+          <div class="project-icon">
+            <i class="fa-solid fa-om"></i>
+          </div>
+          <span class="project-tag">Interactive</span>
+        </div>
+        <h3>God Vinayaka Web</h3>
+        <p>A devotional interactive web experience featuring custom visual canvas elements and ambient responsive design
+          built with modern web tools.</p>
+        <div class="project-tech">
+          <span>Lovable</span>
+          <span>Interactive Canvas</span>
+          <span>UI/UX</span>
+        </div>
+        <div class="project-links">
+          <a href="https://vinayaka-divine-canvas.lovable.app" target="_blank" rel="noopener noreferrer"
+            class="btn-project">
+            <span>Live Demo</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
       </div>
-
     </div>
   </section>
 
-  <!-- Contact -->
+  <!-- Contact Section -->
   <section class="section" id="contact">
-    <h2 class="section-title">Contact</h2>
+    <div class="section-header">
+      <p class="section-tag">LET'S CONNECT</p>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
 
     <div class="contact-container">
-      <div class="project-card">
-        <h3>EMAIL</h3>
-        <a>hemasundarpalisetti@gmail.com</a>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+        <h3>Email</h3>
+        <p class="contact-value">hemasundarpalisetti@gmail.com</p>
+        <a href="mailto:hemasundarpalisetti@gmail.com" class="btn-contact">
+          <span>Send Message</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </a>
       </div>
-      <div class="project-card">
-        <h3>GITHUB</h3>
-        <a href="https://github.com/hemasundarpalisetti" class="btn-small">VISIT</a>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <i class="fa-brands fa-github"></i>
+        </div>
+        <h3>GitHub</h3>
+        <p class="contact-value">@hemasundarpalisetti</p>
+        <a href="https://github.com/hemasundarpalisetti" target="_blank" rel="noopener noreferrer" class="btn-contact">
+          <span>Visit Profile</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
       </div>
-       <div class="project-card">
-        <h3>LINKEDIN</h3>
-        <a href="https://www.linkedin.com/in/hemasundar-palisetti-8362783b2?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn-small">VISIT</a>
+
+      <div class="contact-card">
+        <div class="contact-icon">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+        <h3>LinkedIn</h3>
+        <p class="contact-value">Hema Sundar Palisetti</p>
+        <a href="https://www.linkedin.com/in/hemasundar-palisetti-8362783b2?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer" class="btn-contact">
+          <span>Connect</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <p>© 2026 Hema Sundar | Portfolio</p>
+    <div class="footer-content">
+      <p>© 2026 <strong>Hema Sundar</strong>. Built with passion & modern web technologies.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/hemasundarpalisetti" target="_blank" rel="noopener noreferrer"
+          aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/hemasundar-palisetti-8362783b2" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:hemasundarpalisetti@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
   </footer>
 
+  <!-- Main JavaScript -->
   <script src="script.js"></script>
-
 </body>
+
 </html>
